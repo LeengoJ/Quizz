@@ -1,0 +1,15 @@
+# Created: 2026-07-07
+# Apache configuration for Yii2 pretty URL support
+
+RewriteEngine On
+
+# Redirect to HTTPS if needed (uncomment for production)
+# RewriteCond %{HTTPS} off
+# RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# If a directory or a file exists, ignore the rewrite
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Otherwise forward everything to index.php
+RewriteRule . index.php

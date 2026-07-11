@@ -1,0 +1,3 @@
+Tuyệt đối không được tự động xóa file dù là bạn tự tạo hay có sẵn trong hệ thống.
+Mỗi file code tạo ra đều phải ghi ngày ở đầu file, file code ngày hôm trước không được sửa trực tiếp mà phải tạo file .bak lưu file cũ trước rồi mới sửa
+File Review sẽ được ghi vào folder reviews, tên file sẽ có dạng Phase_?_task_?_detail....md
